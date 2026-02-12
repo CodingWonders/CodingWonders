@@ -25,11 +25,11 @@ Thanks to the power of an old, yet reliable, version of Visual Studio (Ultimate 
 - [WIM Explorer](https://github.com/CodingWonders/WIM-Explorer), a basic file explorer for Windows images
 - [UnattendGen](https://github.com/CodingWonders/UnattendGen), a console application that lets you create unattended answer files
 - [Sysprep Preparator](https://github.com/CodingWonders/SysprepPreparator), a tool that prepares computers for Sysprep
+- [MicroWin](https://github.com/CodingWonders/MicroWin)
 
 I'm also finding issues in other projects and trying to fix them. Some projects I've contributed to are:
 
 - [WinGet packages](https://github.com/microsoft/winget-pkgs)
-- [Windows Utility (formerly Windows Toolbox) (MicroWin component)](https://github.com/ChrisTitusTech/winutil)
 - [Mac Utility (*because I hate macOS by default so much that I want to work on it, though I'll do it when I can/want*)](https://github.com/ChrisTitusTech/macutil)
 
 Other projects I've worked on are:
