@@ -13,10 +13,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+<!--  git_scc_dev11_bgcard_start -->
+
 <p align="center">
   <!-- <img src="https://github.com/CodingWonders/CodingWonders/assets/101426328/914637fb-42fa-463d-b62f-6be357143d80" /> -->
-  <img width="1920" height="1080" alt="gh_cw_banner" src="https://github.com/user-attachments/assets/c45d7bc4-3aba-4af5-8e11-327a2038c6d1" />
+  <!-- <img width="1920" height="1080" alt="gh_cw_banner" src="https://github.com/user-attachments/assets/c45d7bc4-3aba-4af5-8e11-327a2038c6d1" /> -->
+  <img width="1920" height="1080" alt="gh_cw_banner_2027" src="https://github.com/user-attachments/assets/0f176669-4d4f-4505-9bc6-eac0c54708b6" />
 </p>
+
+<!-- git_scc_dev11_bgcard_end -->
 
 Thanks to the power of an old, yet reliable, version of Visual Studio (Ultimate 2012); powerful and amazing products are being created.
 
@@ -27,15 +32,10 @@ Thanks to the power of an old, yet reliable, version of Visual Studio (Ultimate 
 - [Sysprep Preparator](https://github.com/CodingWonders/SysprepPreparator), a tool that prepares computers for Sysprep
 - [MicroWin](https://github.com/CodingWonders/MicroWin)
 
-I'm also finding issues in other projects and trying to fix them. Some projects I've contributed to are:
+<p align="center">
+  <img width="1920" height="1080" alt="gh_cw_banner_2027_page2" src="https://github.com/user-attachments/assets/d8bb75f5-c8fa-4ee4-82e3-b8d005679fc1" />
+</p>
 
-- [WinGet packages](https://github.com/microsoft/winget-pkgs)
-- [Mac Utility (*because I hate macOS by default so much that I want to work on it, though I'll do it when I can/want*)](https://github.com/ChrisTitusTech/macutil)
-
-Other projects I've worked on are:
-
-- [Code Backup Utility](https://github.com/CodingWonders/code-backup-util), a Power Automate flow designed to back up code files daily (**Past project**)
-- [ix.io Uploader](https://github.com/CodingWonders/ix-uploader), a simple C# program designed to upload text files to [ix.io](http://ix.io) (**Past project**)
 
 ### Want to challenge me?
 
